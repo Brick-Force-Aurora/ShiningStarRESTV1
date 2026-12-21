@@ -17,7 +17,7 @@ import io.netty.util.AttributeKey;
 import me.lauriichan.snowframe.ConfigModule;
 import me.lauriichan.snowframe.SnowFrame;
 import me.lauriichan.snowframe.extension.Extension;
-import me.lauriichan.snowframe.util.http.netty.HttpNode;
+import me.lauriichan.snowframe.util.http.netty.server.HttpNode;
 import me.lauriichan.snowframe.util.http.netty.server.HttpInit;
 import me.lauriichan.snowframe.util.http.netty.server.IHttpConfig;
 

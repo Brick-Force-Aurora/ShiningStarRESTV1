@@ -29,7 +29,7 @@ import me.lauriichan.snowframe.util.http.HttpData;
 import me.lauriichan.snowframe.util.http.HttpHeaders;
 import me.lauriichan.snowframe.util.http.data.HttpEncoded;
 import me.lauriichan.snowframe.util.http.data.MultiFormData;
-import me.lauriichan.snowframe.util.http.netty.HttpPath;
+import me.lauriichan.snowframe.util.http.netty.server.HttpPath;
 import me.lauriichan.snowframe.util.http.netty.type.NettyContentType;
 import me.lauriichan.snowframe.util.http.server.Response;
 import me.lauriichan.snowframe.util.http.type.HttpContentType;

@@ -3,10 +3,10 @@ package de.brickforceaurora.restv1.integration.api.webv2;
 import it.unimi.dsi.fastutil.objects.ObjectArrayList;
 import it.unimi.dsi.fastutil.objects.ObjectLists;
 import me.lauriichan.snowframe.util.http.HttpMethod;
-import me.lauriichan.snowframe.util.http.netty.HttpNode;
-import me.lauriichan.snowframe.util.http.netty.IAuthenticator;
-import me.lauriichan.snowframe.util.http.netty.IBodylessNettyHttpHandler;
-import me.lauriichan.snowframe.util.http.netty.INettyHttpHandler;
+import me.lauriichan.snowframe.util.http.netty.server.HttpNode;
+import me.lauriichan.snowframe.util.http.netty.server.IAuthenticator;
+import me.lauriichan.snowframe.util.http.netty.server.IBodylessNettyHttpHandler;
+import me.lauriichan.snowframe.util.http.netty.server.INettyHttpHandler;
 import me.lauriichan.snowframe.util.http.type.HttpContentType;
 
 public class WebContextImpl<T> implements IWebContext<T> {

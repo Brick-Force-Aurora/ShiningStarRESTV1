@@ -6,7 +6,7 @@ import it.unimi.dsi.fastutil.objects.ObjectList;
 import me.lauriichan.snowframe.util.http.HttpCode;
 import me.lauriichan.snowframe.util.http.HttpHeaders;
 import me.lauriichan.snowframe.util.http.HttpMethod;
-import me.lauriichan.snowframe.util.http.netty.IAuthenticator;
+import me.lauriichan.snowframe.util.http.netty.server.IAuthenticator;
 import me.lauriichan.snowframe.util.http.netty.server.HttpRouter;
 import me.lauriichan.snowframe.util.http.server.Response;
 

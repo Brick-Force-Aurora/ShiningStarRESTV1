@@ -15,7 +15,7 @@
 		<project.source.baseDir>de/brickforceaurora/restv1</project.source.baseDir>
 
 		<!-- Dependency versions -->
-		<dep.snowframe.version>0.3.0</dep.snowframe.version>
+		<dep.snowframe.version>0.4.0</dep.snowframe.version>
 		<dep.laylib.version>0.4.2-SNAPSHOT</dep.laylib.version>
 		<dep.fastutil.version>8.5.18</dep.fastutil.version>
 		<dep.plexusutils.version>4.0.3</dep.plexusutils.version>
